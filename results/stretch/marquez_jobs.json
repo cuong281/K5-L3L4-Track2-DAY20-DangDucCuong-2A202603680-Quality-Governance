@@ -1,0 +1,64 @@
+{
+  "url": "http://127.0.0.1:29201/api/v1/lineage",
+  "events": 8,
+  "http_codes": [
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201
+  ],
+  "jobs": [
+    {
+      "name": "ingest_orders",
+      "latest_run_id": "9b7f7fdf-d7fc-4ad5-8d52-652cb5c1ad15",
+      "latest_run_state": "COMPLETED",
+      "run_id_matches_events": true,
+      "inputs": [
+        "source.orders"
+      ],
+      "outputs": [
+        "bronze.order_events"
+      ]
+    },
+    {
+      "name": "normalize_orders",
+      "latest_run_id": "c840ad71-0d4f-544e-8637-065fbd10fef4",
+      "latest_run_state": "COMPLETED",
+      "run_id_matches_events": true,
+      "inputs": [
+        "bronze.order_events"
+      ],
+      "outputs": [
+        "silver.orders"
+      ]
+    },
+    {
+      "name": "publish_gold",
+      "latest_run_id": "6ec17e71-5cc7-5e49-9440-86ef278dc0ab",
+      "latest_run_state": "COMPLETED",
+      "run_id_matches_events": true,
+      "inputs": [
+        "silver.orders"
+      ],
+      "outputs": [
+        "gold.orders"
+      ]
+    },
+    {
+      "name": "serve_orders_agent",
+      "latest_run_id": "763e91db-d3fc-519b-8144-86dd497712ef",
+      "latest_run_state": "COMPLETED",
+      "run_id_matches_events": true,
+      "inputs": [
+        "silver.orders"
+      ],
+      "outputs": [
+        "serving.orders_agent"
+      ]
+    }
+  ]
+}

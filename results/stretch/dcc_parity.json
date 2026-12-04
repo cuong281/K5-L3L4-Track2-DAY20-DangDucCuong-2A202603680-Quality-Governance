@@ -1,0 +1,995 @@
+{
+  "cases": [
+    {
+      "case": "minor_rename",
+      "candidate": "tests/fixtures/cp3/minor_rename.odcs.yaml",
+      "core": "BLOCK",
+      "core_reason": "BREAKING_REQUIRES_MAJOR",
+      "breaking_exit": 1,
+      "breaking_output": {
+        "v1": ".\\contracts\\orders.odcs.yaml",
+        "v2": "<tmp>\\minor_rename.odcs.yaml",
+        "perspective": "consumer",
+        "summary": [
+          {
+            "path": "schema.orders.properties.order_status",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at schema.orders.properties.order_status",
+            "rule_id": "summary:property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status",
+            "change_type": "removed",
+            "level": "error",
+            "direction": null,
+            "message": "Error impact at schema.orders.properties.status",
+            "rule_id": "summary:property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "servers.lab",
+            "change_type": "updated",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at servers.lab",
+            "rule_id": "summary:metadata-or-unknown-change",
+            "old_value": ":memory:",
+            "new_value": "<tmp>/minor_rename.duckdb"
+          },
+          {
+            "path": "version",
+            "change_type": "updated",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at version",
+            "rule_id": "summary:metadata-or-unknown-change",
+            "old_value": "1.4.0",
+            "new_value": "1.5.0"
+          }
+        ],
+        "entries": [
+          {
+            "path": "schema.orders.properties.order_status",
+            "change_type": "added",
+            "level": "info",
+            "direction": "tightens",
+            "message": "Added property order_status",
+            "rule_id": "property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.cancelled",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.cancelled",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.cancelled.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.cancelled.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "cancelled"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.paid",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.paid",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.paid.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.paid.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "paid"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.pending",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.pending",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.pending.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.pending.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "pending"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.refunded",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.refunded",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.refunded.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.refunded.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "refunded"
+          },
+          {
+            "path": "schema.orders.properties.order_status.logicalType",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added type at schema.orders.properties.order_status.logicalType",
+            "rule_id": "type-changed",
+            "old_value": null,
+            "new_value": "string"
+          },
+          {
+            "path": "schema.orders.properties.order_status.required",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added requiredness at schema.orders.properties.order_status.required",
+            "rule_id": "required-changed",
+            "old_value": null,
+            "new_value": "True"
+          },
+          {
+            "path": "schema.orders.properties.status",
+            "change_type": "removed",
+            "level": "error",
+            "direction": "loosens",
+            "message": "Removed property status",
+            "rule_id": "property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.cancelled",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.cancelled",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.cancelled.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.cancelled.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "cancelled",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.paid",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.paid",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.paid.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.paid.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "paid",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.pending",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.pending",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.pending.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.pending.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "pending",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.refunded",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.refunded",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.refunded.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.refunded.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "refunded",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.logicalType",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed type at schema.orders.properties.status.logicalType",
+            "rule_id": "type-changed",
+            "old_value": "string",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.required",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed requiredness at schema.orders.properties.status.required",
+            "rule_id": "required-changed",
+            "old_value": "True",
+            "new_value": null
+          },
+          {
+            "path": "servers.lab.database",
+            "change_type": "updated",
+            "level": "info",
+            "direction": "untested",
+            "message": "Changed contract at servers.lab.database from ':memory:' to '<tmp>/minor_rename.duckdb'",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": ":memory:",
+            "new_value": "<tmp>/minor_rename.duckdb"
+          },
+          {
+            "path": "servers.lab.schema",
+            "change_type": "added",
+            "level": "info",
+            "direction": "untested",
+            "message": "Added contract at servers.lab.schema",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": "main"
+          },
+          {
+            "path": "version",
+            "change_type": "updated",
+            "level": "info",
+            "direction": "untested",
+            "message": "Changed contract at version from '1.4.0' to '1.5.0'",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": "1.4.0",
+            "new_value": "1.5.0"
+          }
+        ],
+        "is_breaking": true
+      },
+      "ci_exit": 0,
+      "ci_junit": "dcc_minor_rename.xml",
+      "ci_output": "│ Check that field currency has type string                                                            │ currency     │         │\n│ passed │ Check that field currency has no missing values                                                      │ currency     │         │\n│ passed │ Check that field 'customer_id' is present                                                            │ customer_id  │         │\n│ passed │ Check that field customer_id has type string                                                         │ customer_id  │         │\n│ passed │ Check that field customer_id has no missing values                                                   │ customer_id  │         │\n│ passed │ Check that field 'order_id' is present                                                               │ order_id     │         │\n│ passed │ Check that field order_id has type string                                                            │ order_id     │         │\n│ passed │ Check that field order_id has no missing values                                                      │ order_id     │         │\n│ passed │ Check that primary key field order_id has no duplicate values                                        │ order_id     │         │\n│ passed │ Check that field 'order_status' is present                                                           │ order_status │         │\n│ passed │ Check that field order_status has type string                                                        │ order_status │         │\n│ passed │ Check that field order_status has no missing values                                                  │ order_status │         │\n│ passed │ Check that field order_status only contains enum values ['pending', 'paid', 'cancelled', 'refunded'] │ order_status │         │\n└────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────┴─────────┘\n🟢 Data contract is valid. Ran 17 checks. Took 0.875278 seconds."
+    },
+    {
+      "case": "major_unapproved",
+      "candidate": "tests/fixtures/cp3/major.odcs.yaml",
+      "core": "BLOCK",
+      "core_reason": "MISSING_CONSUMER_APPROVAL",
+      "breaking_exit": 1,
+      "breaking_output": {
+        "v1": ".\\contracts\\orders.odcs.yaml",
+        "v2": "<tmp>\\major_unapproved.odcs.yaml",
+        "perspective": "consumer",
+        "summary": [
+          {
+            "path": "schema.orders.properties.order_status",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at schema.orders.properties.order_status",
+            "rule_id": "summary:property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status",
+            "change_type": "removed",
+            "level": "error",
+            "direction": null,
+            "message": "Error impact at schema.orders.properties.status",
+            "rule_id": "summary:property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "servers.lab",
+            "change_type": "updated",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at servers.lab",
+            "rule_id": "summary:metadata-or-unknown-change",
+            "old_value": ":memory:",
+            "new_value": "<tmp>/major_unapproved.duckdb"
+          },
+          {
+            "path": "version",
+            "change_type": "updated",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at version",
+            "rule_id": "summary:metadata-or-unknown-change",
+            "old_value": "1.4.0",
+            "new_value": "2.0.0"
+          }
+        ],
+        "entries": [
+          {
+            "path": "schema.orders.properties.order_status",
+            "change_type": "added",
+            "level": "info",
+            "direction": "tightens",
+            "message": "Added property order_status",
+            "rule_id": "property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.cancelled",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.cancelled",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.cancelled.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.cancelled.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "cancelled"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.paid",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.paid",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.paid.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.paid.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "paid"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.pending",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.pending",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.pending.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.pending.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "pending"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.refunded",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.refunded",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.refunded.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.refunded.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "refunded"
+          },
+          {
+            "path": "schema.orders.properties.order_status.logicalType",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added type at schema.orders.properties.order_status.logicalType",
+            "rule_id": "type-changed",
+            "old_value": null,
+            "new_value": "string"
+          },
+          {
+            "path": "schema.orders.properties.order_status.required",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added requiredness at schema.orders.properties.order_status.required",
+            "rule_id": "required-changed",
+            "old_value": null,
+            "new_value": "True"
+          },
+          {
+            "path": "schema.orders.properties.status",
+            "change_type": "removed",
+            "level": "error",
+            "direction": "loosens",
+            "message": "Removed property status",
+            "rule_id": "property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.cancelled",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.cancelled",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.cancelled.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.cancelled.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "cancelled",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.paid",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.paid",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.paid.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.paid.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "paid",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.pending",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.pending",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.pending.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.pending.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "pending",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.refunded",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.refunded",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.refunded.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.refunded.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "refunded",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.logicalType",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed type at schema.orders.properties.status.logicalType",
+            "rule_id": "type-changed",
+            "old_value": "string",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.required",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed requiredness at schema.orders.properties.status.required",
+            "rule_id": "required-changed",
+            "old_value": "True",
+            "new_value": null
+          },
+          {
+            "path": "servers.lab.database",
+            "change_type": "updated",
+            "level": "info",
+            "direction": "untested",
+            "message": "Changed contract at servers.lab.database from ':memory:' to '<tmp>/major_unapproved.duckdb'",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": ":memory:",
+            "new_value": "<tmp>/major_unapproved.duckdb"
+          },
+          {
+            "path": "servers.lab.schema",
+            "change_type": "added",
+            "level": "info",
+            "direction": "untested",
+            "message": "Added contract at servers.lab.schema",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": "main"
+          },
+          {
+            "path": "version",
+            "change_type": "updated",
+            "level": "info",
+            "direction": "untested",
+            "message": "Changed contract at version from '1.4.0' to '2.0.0'",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": "1.4.0",
+            "new_value": "2.0.0"
+          }
+        ],
+        "is_breaking": true
+      },
+      "ci_exit": 0,
+      "ci_junit": "dcc_major_unapproved.xml",
+      "ci_output": "│ Check that field currency has type string                                                            │ currency     │         │\n│ passed │ Check that field currency has no missing values                                                      │ currency     │         │\n│ passed │ Check that field 'customer_id' is present                                                            │ customer_id  │         │\n│ passed │ Check that field customer_id has type string                                                         │ customer_id  │         │\n│ passed │ Check that field customer_id has no missing values                                                   │ customer_id  │         │\n│ passed │ Check that field 'order_id' is present                                                               │ order_id     │         │\n│ passed │ Check that field order_id has type string                                                            │ order_id     │         │\n│ passed │ Check that field order_id has no missing values                                                      │ order_id     │         │\n│ passed │ Check that primary key field order_id has no duplicate values                                        │ order_id     │         │\n│ passed │ Check that field 'order_status' is present                                                           │ order_status │         │\n│ passed │ Check that field order_status has type string                                                        │ order_status │         │\n│ passed │ Check that field order_status has no missing values                                                  │ order_status │         │\n│ passed │ Check that field order_status only contains enum values ['pending', 'paid', 'cancelled', 'refunded'] │ order_status │         │\n└────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────┴─────────┘\n🟢 Data contract is valid. Ran 17 checks. Took 0.886127 seconds."
+    },
+    {
+      "case": "major_approved",
+      "candidate": "tests/fixtures/cp3/major.odcs.yaml",
+      "core": "PASS",
+      "core_reason": "MIGRATION_VERIFIED",
+      "breaking_exit": 1,
+      "breaking_output": {
+        "v1": ".\\contracts\\orders.odcs.yaml",
+        "v2": "<tmp>\\major_approved.odcs.yaml",
+        "perspective": "consumer",
+        "summary": [
+          {
+            "path": "schema.orders.properties.order_status",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at schema.orders.properties.order_status",
+            "rule_id": "summary:property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status",
+            "change_type": "removed",
+            "level": "error",
+            "direction": null,
+            "message": "Error impact at schema.orders.properties.status",
+            "rule_id": "summary:property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "servers.lab",
+            "change_type": "updated",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at servers.lab",
+            "rule_id": "summary:metadata-or-unknown-change",
+            "old_value": ":memory:",
+            "new_value": "<tmp>/major_approved.duckdb"
+          },
+          {
+            "path": "version",
+            "change_type": "updated",
+            "level": "info",
+            "direction": null,
+            "message": "Info impact at version",
+            "rule_id": "summary:metadata-or-unknown-change",
+            "old_value": "1.4.0",
+            "new_value": "2.0.0"
+          }
+        ],
+        "entries": [
+          {
+            "path": "schema.orders.properties.order_status",
+            "change_type": "added",
+            "level": "info",
+            "direction": "tightens",
+            "message": "Added property order_status",
+            "rule_id": "property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.cancelled",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.cancelled",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.cancelled.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.cancelled.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "cancelled"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.paid",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.paid",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.paid.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.paid.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "paid"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.pending",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.pending",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.pending.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.pending.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "pending"
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.refunded",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added contract at schema.orders.properties.order_status.enum.refunded",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.order_status.enum.refunded.value",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added allowed values at schema.orders.properties.order_status.enum.refunded.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": "refunded"
+          },
+          {
+            "path": "schema.orders.properties.order_status.logicalType",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added type at schema.orders.properties.order_status.logicalType",
+            "rule_id": "type-changed",
+            "old_value": null,
+            "new_value": "string"
+          },
+          {
+            "path": "schema.orders.properties.order_status.required",
+            "change_type": "added",
+            "level": "info",
+            "direction": null,
+            "message": "Added requiredness at schema.orders.properties.order_status.required",
+            "rule_id": "required-changed",
+            "old_value": null,
+            "new_value": "True"
+          },
+          {
+            "path": "schema.orders.properties.status",
+            "change_type": "removed",
+            "level": "error",
+            "direction": "loosens",
+            "message": "Removed property status",
+            "rule_id": "property-added-or-removed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum",
+            "rule_id": "enum-constraint-changed",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.cancelled",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.cancelled",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.cancelled.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.cancelled.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "cancelled",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.paid",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.paid",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.paid.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.paid.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "paid",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.pending",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.pending",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.pending.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.pending.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "pending",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.refunded",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed contract at schema.orders.properties.status.enum.refunded",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.enum.refunded.value",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed allowed values at schema.orders.properties.status.enum.refunded.value",
+            "rule_id": "enum-constraint-changed",
+            "old_value": "refunded",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.logicalType",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed type at schema.orders.properties.status.logicalType",
+            "rule_id": "type-changed",
+            "old_value": "string",
+            "new_value": null
+          },
+          {
+            "path": "schema.orders.properties.status.required",
+            "change_type": "removed",
+            "level": "info",
+            "direction": null,
+            "message": "Removed requiredness at schema.orders.properties.status.required",
+            "rule_id": "required-changed",
+            "old_value": "True",
+            "new_value": null
+          },
+          {
+            "path": "servers.lab.database",
+            "change_type": "updated",
+            "level": "info",
+            "direction": "untested",
+            "message": "Changed contract at servers.lab.database from ':memory:' to '<tmp>/major_approved.duckdb'",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": ":memory:",
+            "new_value": "<tmp>/major_approved.duckdb"
+          },
+          {
+            "path": "servers.lab.schema",
+            "change_type": "added",
+            "level": "info",
+            "direction": "untested",
+            "message": "Added contract at servers.lab.schema",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": null,
+            "new_value": "main"
+          },
+          {
+            "path": "version",
+            "change_type": "updated",
+            "level": "info",
+            "direction": "untested",
+            "message": "Changed contract at version from '1.4.0' to '2.0.0'",
+            "rule_id": "metadata-or-unknown-change",
+            "old_value": "1.4.0",
+            "new_value": "2.0.0"
+          }
+        ],
+        "is_breaking": true
+      },
+      "ci_exit": 0,
+      "ci_junit": "dcc_major_approved.xml",
+      "ci_output": "│ Check that field currency has type string                                                            │ currency     │         │\n│ passed │ Check that field currency has no missing values                                                      │ currency     │         │\n│ passed │ Check that field 'customer_id' is present                                                            │ customer_id  │         │\n│ passed │ Check that field customer_id has type string                                                         │ customer_id  │         │\n│ passed │ Check that field customer_id has no missing values                                                   │ customer_id  │         │\n│ passed │ Check that field 'order_id' is present                                                               │ order_id     │         │\n│ passed │ Check that field order_id has type string                                                            │ order_id     │         │\n│ passed │ Check that field order_id has no missing values                                                      │ order_id     │         │\n│ passed │ Check that primary key field order_id has no duplicate values                                        │ order_id     │         │\n│ passed │ Check that field 'order_status' is present                                                           │ order_status │         │\n│ passed │ Check that field order_status has type string                                                        │ order_status │         │\n│ passed │ Check that field order_status has no missing values                                                  │ order_status │         │\n│ passed │ Check that field order_status only contains enum values ['pending', 'paid', 'cancelled', 'refunded'] │ order_status │         │\n└────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────┴─────────┘\n🟢 Data contract is valid. Ran 17 checks. Took 0.880975 seconds."
+    }
+  ],
+  "explanation": "datacontract-cli chỉ thấy hai tệp hợp đồng và dữ liệu: `breaking` so cấu trúc base với candidate, `ci` kiểm schema và chất lượng của dữ liệu trên server lab. Trên cả ba ca, `breaking` trả 1 vì đổi tên status → order_status là mất cột và thêm cột, còn `ci` trả 0 vì orders_v2 khớp schema candidate; DCC không nói minor 1.5.0 phải là major. Hai ca major_unapproved và major_approved dùng cùng candidate 2.0.0 nên cho cùng mã thoát DCC. Cổng core còn xét những điều DCC không biết: phiên bản có tăng đủ mức không, registry phê duyệt ở base có đủ consumer bắt buộc và khớp SHA-256 của đúng candidate không, migration status → order_status có khớp không. Do đó core cho BLOCK/MISSING_CONSUMER_APPROVAL ở ca chưa duyệt dù DCC không phân biệt, và DCC không thay được cổng phê duyệt."
+}
